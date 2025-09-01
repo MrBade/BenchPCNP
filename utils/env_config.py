@@ -1,0 +1,45 @@
+# circuit_env.py
+CANVAS_SIZE = (512, 768)
+# CANVAS_SIZE = (768, 1024)
+
+# place.py
+ROW_STRIDE = 32
+COL_STRIDE = 32
+OBSERVATION_NUM = 6     # 状态参数个数 (x, y, l, h, a, pin_n)
+PIN_PARAM_NUM = 3       # 管脚参数个数 (x, y, orient)
+DISTILL_NUMS = 0
+DISTILL_MODE = "TP"
+ROW_VALUE = CANVAS_SIZE[0] // ROW_STRIDE - 0
+COL_VALUE = CANVAS_SIZE[1] // COL_STRIDE - 0
+
+TOTAL_LINES_NUM = 10
+
+BEST_DIS = 140
+
+CIRCUIT_PATH = "Net2Circuit/circuit/amplifier1.txt"
+
+# circuit_env.py
+ACTION_SIZE = ROW_VALUE * COL_VALUE
+OBSERVATION_SIZE = ACTION_SIZE
+
+# net.py
+LINE_COLOR = 125
+MIN_UNIT_LENGTH = 20
+MAX_UNIT_LENGTH = 50
+MIN_SPLIT_DISTANCE = 40
+MIN_ABOLISH_DISTANCE = 8
+
+LINE_EXCLUDE_DISTANCE = 20
+MAX_PAN_DISTANCE = 6
+
+# unit.py
+PIN_LENGTH = 8
+
+# canvas.py
+EDGE_INDENT_LEN = 10
+
+
+# all
+CORE_UNITS = ["Amp3", "Amp5", "SPX1117", "74LS138", "IC_8p", "DS1302", "AN7112", "LM2575", "LP2951", "MAX639", "T",
+              "UCC27324DGN", "TPS79618", "TMP300BIDCK", "PC817X4NSZ0F", "IC_15p", "Amp8", "ADR3433", "AD620", "IC"]
+IN_UNITS = ["In", "In_3p", "In_2p"]

@@ -1,0 +1,2643 @@
+{
+    "nodes": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "U1",
+        "U2",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "LED1",
+        "LED3",
+        "LED29",
+        "LED30",
+        "LED57",
+        "LED58",
+        "LED85",
+        "LED86",
+        "LED113",
+        "LED114",
+        "LED141",
+        "LED142",
+        "LED169",
+        "LED170",
+        "LED197",
+        "LED198",
+        "LED4",
+        "LED5",
+        "LED6",
+        "LED7",
+        "LED8",
+        "LED9",
+        "LED10",
+        "LED11",
+        "LED12",
+        "LED13",
+        "LED14",
+        "LED15",
+        "LED2",
+        "LED16",
+        "LED43",
+        "LED44",
+        "LED71",
+        "LED72",
+        "LED99",
+        "LED100",
+        "LED127",
+        "LED128",
+        "LED155",
+        "LED156",
+        "LED183",
+        "LED184",
+        "LED210",
+        "LED211",
+        "LED17",
+        "LED18",
+        "LED19",
+        "LED20",
+        "LED21",
+        "LED22",
+        "LED23",
+        "LED24",
+        "LED25",
+        "LED26",
+        "LED27",
+        "LED28",
+        "LED31",
+        "LED32",
+        "LED59",
+        "LED60",
+        "LED87",
+        "LED88",
+        "LED115",
+        "LED116",
+        "LED143",
+        "LED144",
+        "LED171",
+        "LED172",
+        "LED199",
+        "LED200",
+        "LED33",
+        "LED34",
+        "LED61",
+        "LED62",
+        "LED89",
+        "LED90",
+        "LED117",
+        "LED118",
+        "LED145",
+        "LED146",
+        "LED173",
+        "LED174",
+        "LED201",
+        "LED202",
+        "LED35",
+        "LED36",
+        "LED63",
+        "LED64",
+        "LED91",
+        "LED92",
+        "LED119",
+        "LED120",
+        "LED147",
+        "LED148",
+        "LED175",
+        "LED176",
+        "LED203",
+        "LED204",
+        "LED37",
+        "LED38",
+        "LED65",
+        "LED66",
+        "LED93",
+        "LED94",
+        "LED121",
+        "LED122",
+        "LED149",
+        "LED150",
+        "LED177",
+        "LED178",
+        "LED205",
+        "LED206",
+        "LED39",
+        "LED40",
+        "LED67",
+        "LED68",
+        "LED95",
+        "LED96",
+        "LED123",
+        "LED124",
+        "LED151",
+        "LED152",
+        "LED179",
+        "LED180",
+        "LED207",
+        "LED208",
+        "LED41",
+        "LED42",
+        "LED69",
+        "LED70",
+        "LED97",
+        "LED98",
+        "LED125",
+        "LED126",
+        "LED153",
+        "LED154",
+        "LED181",
+        "LED182",
+        "LED223",
+        "LED45",
+        "LED46",
+        "LED73",
+        "LED74",
+        "LED101",
+        "LED102",
+        "LED129",
+        "LED130",
+        "LED157",
+        "LED158",
+        "LED185",
+        "LED186",
+        "LED212",
+        "LED213",
+        "LED47",
+        "LED48",
+        "LED75",
+        "LED76",
+        "LED103",
+        "LED104",
+        "LED131",
+        "LED132",
+        "LED159",
+        "LED160",
+        "LED187",
+        "LED188",
+        "LED214",
+        "LED215",
+        "LED49",
+        "LED50",
+        "LED77",
+        "LED78",
+        "LED105",
+        "LED106",
+        "LED133",
+        "LED134",
+        "LED161",
+        "LED162",
+        "LED189",
+        "LED190",
+        "LED216",
+        "LED217",
+        "LED51",
+        "LED52",
+        "LED79",
+        "LED80",
+        "LED107",
+        "LED108",
+        "LED135",
+        "LED136",
+        "LED163",
+        "LED164",
+        "LED191",
+        "LED192",
+        "LED218",
+        "LED219",
+        "LED53",
+        "LED54",
+        "LED81",
+        "LED82",
+        "LED109",
+        "LED110",
+        "LED137",
+        "LED138",
+        "LED165",
+        "LED166",
+        "LED193",
+        "LED194",
+        "LED209",
+        "LED220",
+        "LED55",
+        "LED56",
+        "LED83",
+        "LED84",
+        "LED111",
+        "LED112",
+        "LED139",
+        "LED140",
+        "LED167",
+        "LED168",
+        "LED195",
+        "LED196",
+        "LED221",
+        "LED222",
+        "LED224"
+    ],
+    "hyperedges": [
+        [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "U1",
+            "U2"
+        ],
+        [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C7",
+            "C8",
+            "C9",
+            "C10",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17",
+            "U1",
+            "U2"
+        ],
+        [
+            "C7",
+            "C9",
+            "R1",
+            "R3",
+            "R5",
+            "R6"
+        ],
+        [
+            "C8",
+            "C10",
+            "R2",
+            "R4",
+            "R7",
+            "R8"
+        ],
+        [
+            "LED1",
+            "LED3",
+            "LED29",
+            "LED30",
+            "LED57",
+            "LED58",
+            "LED85",
+            "LED86",
+            "LED113",
+            "LED114",
+            "LED141",
+            "LED142",
+            "LED169",
+            "LED170",
+            "LED197",
+            "LED198",
+            "U1"
+        ],
+        [
+            "LED1",
+            "LED3",
+            "LED4",
+            "LED5",
+            "LED6",
+            "LED7",
+            "LED8",
+            "LED9",
+            "LED10",
+            "LED11",
+            "LED12",
+            "LED13",
+            "LED14",
+            "LED15",
+            "U1"
+        ],
+        [
+            "LED2",
+            "LED16",
+            "LED43",
+            "LED44",
+            "LED71",
+            "LED72",
+            "LED99",
+            "LED100",
+            "LED127",
+            "LED128",
+            "LED155",
+            "LED156",
+            "LED183",
+            "LED184",
+            "LED210",
+            "LED211",
+            "U2"
+        ],
+        [
+            "LED2",
+            "LED16",
+            "LED17",
+            "LED18",
+            "LED19",
+            "LED20",
+            "LED21",
+            "LED22",
+            "LED23",
+            "LED24",
+            "LED25",
+            "LED26",
+            "LED27",
+            "LED28",
+            "U2"
+        ],
+        [
+            "LED4",
+            "LED5",
+            "LED31",
+            "LED32",
+            "LED59",
+            "LED60",
+            "LED87",
+            "LED88",
+            "LED115",
+            "LED116",
+            "LED143",
+            "LED144",
+            "LED171",
+            "LED172",
+            "LED199",
+            "LED200",
+            "U1"
+        ],
+        [
+            "LED6",
+            "LED7",
+            "LED33",
+            "LED34",
+            "LED61",
+            "LED62",
+            "LED89",
+            "LED90",
+            "LED117",
+            "LED118",
+            "LED145",
+            "LED146",
+            "LED173",
+            "LED174",
+            "LED201",
+            "LED202",
+            "U1"
+        ],
+        [
+            "LED8",
+            "LED9",
+            "LED35",
+            "LED36",
+            "LED63",
+            "LED64",
+            "LED91",
+            "LED92",
+            "LED119",
+            "LED120",
+            "LED147",
+            "LED148",
+            "LED175",
+            "LED176",
+            "LED203",
+            "LED204",
+            "U1"
+        ],
+        [
+            "LED10",
+            "LED11",
+            "LED37",
+            "LED38",
+            "LED65",
+            "LED66",
+            "LED93",
+            "LED94",
+            "LED121",
+            "LED122",
+            "LED149",
+            "LED150",
+            "LED177",
+            "LED178",
+            "LED205",
+            "LED206",
+            "U1"
+        ],
+        [
+            "LED12",
+            "LED13",
+            "LED39",
+            "LED40",
+            "LED67",
+            "LED68",
+            "LED95",
+            "LED96",
+            "LED123",
+            "LED124",
+            "LED151",
+            "LED152",
+            "LED179",
+            "LED180",
+            "LED207",
+            "LED208",
+            "U1"
+        ],
+        [
+            "LED14",
+            "LED15",
+            "LED41",
+            "LED42",
+            "LED69",
+            "LED70",
+            "LED97",
+            "LED98",
+            "LED125",
+            "LED126",
+            "LED153",
+            "LED154",
+            "LED181",
+            "LED182",
+            "LED223",
+            "U1"
+        ],
+        [
+            "LED17",
+            "LED18",
+            "LED45",
+            "LED46",
+            "LED73",
+            "LED74",
+            "LED101",
+            "LED102",
+            "LED129",
+            "LED130",
+            "LED157",
+            "LED158",
+            "LED185",
+            "LED186",
+            "LED212",
+            "LED213",
+            "U2"
+        ],
+        [
+            "LED19",
+            "LED20",
+            "LED47",
+            "LED48",
+            "LED75",
+            "LED76",
+            "LED103",
+            "LED104",
+            "LED131",
+            "LED132",
+            "LED159",
+            "LED160",
+            "LED187",
+            "LED188",
+            "LED214",
+            "LED215",
+            "U2"
+        ],
+        [
+            "LED21",
+            "LED22",
+            "LED49",
+            "LED50",
+            "LED77",
+            "LED78",
+            "LED105",
+            "LED106",
+            "LED133",
+            "LED134",
+            "LED161",
+            "LED162",
+            "LED189",
+            "LED190",
+            "LED216",
+            "LED217",
+            "U2"
+        ],
+        [
+            "LED23",
+            "LED24",
+            "LED51",
+            "LED52",
+            "LED79",
+            "LED80",
+            "LED107",
+            "LED108",
+            "LED135",
+            "LED136",
+            "LED163",
+            "LED164",
+            "LED191",
+            "LED192",
+            "LED218",
+            "LED219",
+            "U2"
+        ],
+        [
+            "LED25",
+            "LED26",
+            "LED53",
+            "LED54",
+            "LED81",
+            "LED82",
+            "LED109",
+            "LED110",
+            "LED137",
+            "LED138",
+            "LED165",
+            "LED166",
+            "LED193",
+            "LED194",
+            "LED209",
+            "LED220",
+            "U2"
+        ],
+        [
+            "LED27",
+            "LED28",
+            "LED55",
+            "LED56",
+            "LED83",
+            "LED84",
+            "LED111",
+            "LED112",
+            "LED139",
+            "LED140",
+            "LED167",
+            "LED168",
+            "LED195",
+            "LED196",
+            "LED221",
+            "U2"
+        ],
+        [
+            "LED29",
+            "LED30",
+            "LED31",
+            "LED32",
+            "LED33",
+            "LED34",
+            "LED35",
+            "LED36",
+            "LED37",
+            "LED38",
+            "LED39",
+            "LED40",
+            "LED41",
+            "LED42",
+            "U1"
+        ],
+        [
+            "LED43",
+            "LED44",
+            "LED45",
+            "LED46",
+            "LED47",
+            "LED48",
+            "LED49",
+            "LED50",
+            "LED51",
+            "LED52",
+            "LED53",
+            "LED54",
+            "LED55",
+            "LED56",
+            "U2"
+        ],
+        [
+            "LED57",
+            "LED58",
+            "LED59",
+            "LED60",
+            "LED61",
+            "LED62",
+            "LED63",
+            "LED64",
+            "LED65",
+            "LED66",
+            "LED67",
+            "LED68",
+            "LED69",
+            "LED70",
+            "U1"
+        ],
+        [
+            "LED71",
+            "LED72",
+            "LED73",
+            "LED74",
+            "LED75",
+            "LED76",
+            "LED77",
+            "LED78",
+            "LED79",
+            "LED80",
+            "LED81",
+            "LED82",
+            "LED83",
+            "LED84",
+            "U2"
+        ],
+        [
+            "LED85",
+            "LED86",
+            "LED87",
+            "LED88",
+            "LED89",
+            "LED90",
+            "LED91",
+            "LED92",
+            "LED93",
+            "LED94",
+            "LED95",
+            "LED96",
+            "LED97",
+            "LED98",
+            "U1"
+        ],
+        [
+            "LED99",
+            "LED100",
+            "LED101",
+            "LED102",
+            "LED103",
+            "LED104",
+            "LED105",
+            "LED106",
+            "LED107",
+            "LED108",
+            "LED109",
+            "LED110",
+            "LED111",
+            "LED112",
+            "U2"
+        ],
+        [
+            "LED113",
+            "LED114",
+            "LED115",
+            "LED116",
+            "LED117",
+            "LED118",
+            "LED119",
+            "LED120",
+            "LED121",
+            "LED122",
+            "LED123",
+            "LED124",
+            "LED125",
+            "LED126",
+            "U1"
+        ],
+        [
+            "LED127",
+            "LED128",
+            "LED129",
+            "LED130",
+            "LED131",
+            "LED132",
+            "LED133",
+            "LED134",
+            "LED135",
+            "LED136",
+            "LED137",
+            "LED138",
+            "LED139",
+            "LED140",
+            "U2"
+        ],
+        [
+            "LED141",
+            "LED142",
+            "LED143",
+            "LED144",
+            "LED145",
+            "LED146",
+            "LED147",
+            "LED148",
+            "LED149",
+            "LED150",
+            "LED151",
+            "LED152",
+            "LED153",
+            "LED154",
+            "U1"
+        ],
+        [
+            "LED155",
+            "LED156",
+            "LED157",
+            "LED158",
+            "LED159",
+            "LED160",
+            "LED161",
+            "LED162",
+            "LED163",
+            "LED164",
+            "LED165",
+            "LED166",
+            "LED167",
+            "LED168",
+            "U2"
+        ],
+        [
+            "LED169",
+            "LED170",
+            "LED171",
+            "LED172",
+            "LED173",
+            "LED174",
+            "LED175",
+            "LED176",
+            "LED177",
+            "LED178",
+            "LED179",
+            "LED180",
+            "LED181",
+            "LED182",
+            "U1"
+        ],
+        [
+            "LED183",
+            "LED184",
+            "LED185",
+            "LED186",
+            "LED187",
+            "LED188",
+            "LED189",
+            "LED190",
+            "LED191",
+            "LED192",
+            "LED193",
+            "LED194",
+            "LED195",
+            "LED196",
+            "U2"
+        ],
+        [
+            "LED197",
+            "LED198",
+            "LED199",
+            "LED200",
+            "LED201",
+            "LED202",
+            "LED203",
+            "LED204",
+            "LED205",
+            "LED206",
+            "LED207",
+            "LED208",
+            "LED209",
+            "LED220",
+            "U1"
+        ],
+        [
+            "LED210",
+            "LED211",
+            "LED212",
+            "LED213",
+            "LED214",
+            "LED215",
+            "LED216",
+            "LED217",
+            "LED218",
+            "LED219",
+            "LED221",
+            "LED222",
+            "LED223",
+            "LED224",
+            "U2"
+        ],
+        [
+            "LED222",
+            "LED224",
+            "U1"
+        ],
+        [
+            "R5",
+            "U1"
+        ],
+        [
+            "R6",
+            "U2"
+        ],
+        [
+            "R7",
+            "U1"
+        ],
+        [
+            "R8",
+            "U2"
+        ]
+    ],
+    "y": {
+        "LED": [
+            "LED207",
+            "LED208",
+            "LED209",
+            "LED220",
+            "LED169",
+            "LED170",
+            "LED203",
+            "LED204",
+            "LED205",
+            "LED206",
+            "LED189",
+            "LED190",
+            "LED191",
+            "LED192",
+            "LED193",
+            "LED194",
+            "LED195",
+            "LED196",
+            "LED175",
+            "LED176",
+            "LED177",
+            "LED178",
+            "LED179",
+            "LED180",
+            "LED181",
+            "LED182",
+            "LED197",
+            "LED198",
+            "LED199",
+            "LED200",
+            "LED201",
+            "LED202",
+            "LED218",
+            "LED219",
+            "LED223",
+            "LED224",
+            "LED173",
+            "LED174",
+            "LED210",
+            "LED211",
+            "LED212",
+            "LED213",
+            "LED214",
+            "LED215",
+            "LED216",
+            "LED217",
+            "LED221",
+            "LED222",
+            "LED187",
+            "LED188",
+            "LED1",
+            "LED3",
+            "LED4",
+            "LED5",
+            "LED6",
+            "LED7",
+            "LED8",
+            "LED9",
+            "LED10",
+            "LED11",
+            "LED12",
+            "LED13",
+            "LED14",
+            "LED15",
+            "LED99",
+            "LED100",
+            "LED101",
+            "LED102",
+            "LED103",
+            "LED104",
+            "LED105",
+            "LED106",
+            "LED107",
+            "LED108",
+            "LED109",
+            "LED110",
+            "LED111",
+            "LED112",
+            "LED127",
+            "LED128",
+            "LED129",
+            "LED130",
+            "LED131",
+            "LED132",
+            "LED133",
+            "LED134",
+            "LED135",
+            "LED136",
+            "LED137",
+            "LED138",
+            "LED139",
+            "LED140",
+            "LED155",
+            "LED156",
+            "LED157",
+            "LED158",
+            "LED159",
+            "LED160",
+            "LED161",
+            "LED162",
+            "LED163",
+            "LED164",
+            "LED165",
+            "LED166",
+            "LED167",
+            "LED168",
+            "LED29",
+            "LED30",
+            "LED31",
+            "LED32",
+            "LED33",
+            "LED34",
+            "LED35",
+            "LED36",
+            "LED37",
+            "LED38",
+            "LED39",
+            "LED40",
+            "LED41",
+            "LED42",
+            "LED57",
+            "LED58",
+            "LED59",
+            "LED60",
+            "LED61",
+            "LED62",
+            "LED63",
+            "LED64",
+            "LED65",
+            "LED66",
+            "LED67",
+            "LED68",
+            "LED69",
+            "LED70",
+            "LED85",
+            "LED86",
+            "LED87",
+            "LED88",
+            "LED89",
+            "LED90",
+            "LED91",
+            "LED92",
+            "LED93",
+            "LED94",
+            "LED95",
+            "LED96",
+            "LED97",
+            "LED98",
+            "LED113",
+            "LED114",
+            "LED115",
+            "LED116",
+            "LED117",
+            "LED118",
+            "LED119",
+            "LED120",
+            "LED121",
+            "LED122",
+            "LED123",
+            "LED124",
+            "LED125",
+            "LED126",
+            "LED141",
+            "LED142",
+            "LED143",
+            "LED144",
+            "LED145",
+            "LED146",
+            "LED147",
+            "LED148",
+            "LED149",
+            "LED150",
+            "LED151",
+            "LED152",
+            "LED153",
+            "LED154",
+            "LED2",
+            "LED16",
+            "LED17",
+            "LED18",
+            "LED19",
+            "LED20",
+            "LED21",
+            "LED22",
+            "LED23",
+            "LED24",
+            "LED25",
+            "LED26",
+            "LED27",
+            "LED28",
+            "LED43",
+            "LED44",
+            "LED45",
+            "LED46",
+            "LED47",
+            "LED48",
+            "LED49",
+            "LED50",
+            "LED51",
+            "LED52",
+            "LED53",
+            "LED54",
+            "LED55",
+            "LED56",
+            "LED71",
+            "LED72",
+            "LED73",
+            "LED74",
+            "LED75",
+            "LED76",
+            "LED77",
+            "LED78",
+            "LED79",
+            "LED80",
+            "LED81",
+            "LED82",
+            "LED83",
+            "LED84",
+            "LED183",
+            "LED184",
+            "LED185",
+            "LED186",
+            "LED171",
+            "LED172"
+        ],
+        "ÂË²¨": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5",
+            "C6",
+            "C11",
+            "C12",
+            "C13",
+            "C14",
+            "C15",
+            "C16",
+            "C17"
+        ],
+        "Çý¶¯": [
+            "U1",
+            "C7",
+            "R1",
+            "R5",
+            "C8",
+            "R2",
+            "R7",
+            "U2",
+            "C9",
+            "R3",
+            "R6",
+            "C10",
+            "R4",
+            "R8"
+        ]
+    },
+    "train_mask": {
+        "LED207": true,
+        "LED208": false,
+        "LED209": false,
+        "LED220": false,
+        "LED169": true,
+        "LED170": false,
+        "LED203": true,
+        "LED204": false,
+        "LED205": true,
+        "LED206": false,
+        "LED189": true,
+        "LED190": false,
+        "LED191": false,
+        "LED192": false,
+        "LED193": false,
+        "LED194": false,
+        "LED195": false,
+        "LED196": false,
+        "LED175": true,
+        "LED176": false,
+        "LED177": false,
+        "LED178": false,
+        "LED179": false,
+        "LED180": false,
+        "LED181": false,
+        "LED182": false,
+        "LED197": true,
+        "LED198": false,
+        "LED199": false,
+        "LED200": false,
+        "LED201": false,
+        "LED202": false,
+        "LED218": true,
+        "LED219": false,
+        "LED223": false,
+        "LED224": false,
+        "LED173": true,
+        "LED174": false,
+        "LED210": true,
+        "LED211": false,
+        "LED212": false,
+        "LED213": false,
+        "LED214": false,
+        "LED215": false,
+        "LED216": true,
+        "LED217": false,
+        "LED221": false,
+        "LED222": false,
+        "LED187": true,
+        "LED188": false,
+        "LED1": true,
+        "LED3": false,
+        "LED4": false,
+        "LED5": false,
+        "LED6": false,
+        "LED7": false,
+        "LED8": false,
+        "LED9": false,
+        "LED10": false,
+        "LED11": false,
+        "LED12": false,
+        "LED13": false,
+        "LED14": false,
+        "LED15": false,
+        "LED99": true,
+        "LED100": false,
+        "LED101": false,
+        "LED102": false,
+        "LED103": false,
+        "LED104": false,
+        "LED105": false,
+        "LED106": false,
+        "LED107": false,
+        "LED108": false,
+        "LED109": false,
+        "LED110": false,
+        "LED111": false,
+        "LED112": false,
+        "LED127": true,
+        "LED128": false,
+        "LED129": false,
+        "LED130": false,
+        "LED131": false,
+        "LED132": false,
+        "LED133": false,
+        "LED134": false,
+        "LED135": false,
+        "LED136": false,
+        "LED137": false,
+        "LED138": false,
+        "LED139": false,
+        "LED140": false,
+        "LED155": true,
+        "LED156": false,
+        "LED157": false,
+        "LED158": false,
+        "LED159": false,
+        "LED160": false,
+        "LED161": false,
+        "LED162": false,
+        "LED163": false,
+        "LED164": false,
+        "LED165": false,
+        "LED166": false,
+        "LED167": false,
+        "LED168": false,
+        "LED29": true,
+        "LED30": false,
+        "LED31": false,
+        "LED32": false,
+        "LED33": false,
+        "LED34": false,
+        "LED35": false,
+        "LED36": false,
+        "LED37": false,
+        "LED38": false,
+        "LED39": false,
+        "LED40": false,
+        "LED41": false,
+        "LED42": false,
+        "LED57": true,
+        "LED58": false,
+        "LED59": false,
+        "LED60": false,
+        "LED61": false,
+        "LED62": false,
+        "LED63": false,
+        "LED64": false,
+        "LED65": false,
+        "LED66": false,
+        "LED67": false,
+        "LED68": false,
+        "LED69": false,
+        "LED70": false,
+        "LED85": true,
+        "LED86": false,
+        "LED87": false,
+        "LED88": false,
+        "LED89": false,
+        "LED90": false,
+        "LED91": false,
+        "LED92": false,
+        "LED93": false,
+        "LED94": false,
+        "LED95": false,
+        "LED96": false,
+        "LED97": false,
+        "LED98": false,
+        "LED113": true,
+        "LED114": false,
+        "LED115": false,
+        "LED116": false,
+        "LED117": false,
+        "LED118": false,
+        "LED119": false,
+        "LED120": false,
+        "LED121": false,
+        "LED122": false,
+        "LED123": false,
+        "LED124": false,
+        "LED125": false,
+        "LED126": false,
+        "LED141": true,
+        "LED142": false,
+        "LED143": false,
+        "LED144": false,
+        "LED145": false,
+        "LED146": false,
+        "LED147": false,
+        "LED148": false,
+        "LED149": false,
+        "LED150": false,
+        "LED151": false,
+        "LED152": false,
+        "LED153": false,
+        "LED154": false,
+        "LED2": true,
+        "LED16": false,
+        "LED17": false,
+        "LED18": false,
+        "LED19": false,
+        "LED20": false,
+        "LED21": false,
+        "LED22": false,
+        "LED23": false,
+        "LED24": false,
+        "LED25": false,
+        "LED26": false,
+        "LED27": false,
+        "LED28": false,
+        "LED43": true,
+        "LED44": false,
+        "LED45": false,
+        "LED46": false,
+        "LED47": false,
+        "LED48": false,
+        "LED49": false,
+        "LED50": false,
+        "LED51": false,
+        "LED52": false,
+        "LED53": false,
+        "LED54": false,
+        "LED55": false,
+        "LED56": false,
+        "LED71": true,
+        "LED72": false,
+        "LED73": false,
+        "LED74": false,
+        "LED75": false,
+        "LED76": false,
+        "LED77": false,
+        "LED78": false,
+        "LED79": false,
+        "LED80": false,
+        "LED81": false,
+        "LED82": false,
+        "LED83": false,
+        "LED84": false,
+        "LED183": true,
+        "LED184": false,
+        "LED185": true,
+        "LED186": false,
+        "LED171": true,
+        "LED172": false,
+        "C1": true,
+        "C2": false,
+        "C3": false,
+        "C4": false,
+        "C5": false,
+        "C6": false,
+        "C11": false,
+        "C12": false,
+        "C13": false,
+        "C14": false,
+        "C15": false,
+        "C16": false,
+        "C17": false,
+        "C7": false,
+        "R1": false,
+        "R5": false,
+        "C8": false,
+        "U1": true,
+        "R2": false,
+        "R7": false,
+        "C9": false,
+        "R3": false,
+        "R6": false,
+        "C10": false,
+        "U2": true,
+        "R4": false,
+        "R8": false
+    },
+    "node_info": {
+        "C1": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C2": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C3": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C4": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C5": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C6": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C11": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C12": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C13": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C14": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C15": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C16": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C17": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "R1": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R2": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R3": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R4": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "U1": [
+            "SOP20-X",
+            20,
+            "U"
+        ],
+        "U2": [
+            "SOP20-X",
+            20,
+            "U"
+        ],
+        "C7": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C8": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C9": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "C10": [
+            "C0603-X",
+            2,
+            "C"
+        ],
+        "R5": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R6": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R7": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "R8": [
+            "R0603-X",
+            2,
+            "R"
+        ],
+        "LED1": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED3": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED29": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED30": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED57": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED58": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED85": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED86": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED113": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED114": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED141": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED142": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED169": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED170": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED197": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED198": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED4": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED5": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED6": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED7": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED8": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED9": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED10": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED11": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED12": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED13": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED14": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED15": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED2": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED16": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED43": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED44": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED71": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED72": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED99": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED100": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED127": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED128": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED155": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED156": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED183": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED184": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED210": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED211": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED17": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED18": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED19": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED20": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED21": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED22": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED23": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED24": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED25": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED26": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED27": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED28": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED31": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED32": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED59": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED60": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED87": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED88": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED115": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED116": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED143": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED144": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED171": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED172": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED199": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED200": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED33": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED34": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED61": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED62": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED89": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED90": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED117": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED118": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED145": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED146": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED173": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED174": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED201": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED202": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED35": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED36": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED63": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED64": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED91": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED92": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED119": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED120": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED147": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED148": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED175": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED176": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED203": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED204": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED37": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED38": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED65": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED66": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED93": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED94": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED121": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED122": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED149": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED150": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED177": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED178": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED205": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED206": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED39": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED40": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED67": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED68": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED95": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED96": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED123": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED124": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED151": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED152": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED179": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED180": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED207": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED208": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED41": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED42": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED69": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED70": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED97": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED98": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED125": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED126": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED153": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED154": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED181": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED182": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED223": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED45": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED46": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED73": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED74": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED101": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED102": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED129": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED130": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED157": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED158": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED185": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED186": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED212": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED213": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED47": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED48": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED75": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED76": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED103": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED104": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED131": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED132": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED159": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED160": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED187": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED188": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED214": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED215": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED49": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED50": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED77": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED78": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED105": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED106": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED133": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED134": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED161": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED162": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED189": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED190": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED216": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED217": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED51": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED52": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED79": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED80": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED107": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED108": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED135": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED136": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED163": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED164": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED191": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED192": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED218": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED219": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED53": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED54": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED81": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED82": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED109": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED110": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED137": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED138": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED165": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED166": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED193": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED194": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED209": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED220": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED55": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED56": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED83": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED84": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED111": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED112": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED139": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED140": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED167": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED168": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED195": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED196": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED221": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED222": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ],
+        "LED224": [
+            "LEDS-0603R",
+            2,
+            "LED"
+        ]
+    },
+    "y_num": 251,
+    "x_num": 251
+}
